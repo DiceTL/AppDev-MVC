@@ -8,10 +8,82 @@
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/WebApplication1.styles.css" asp-append-version="true" />
+    <style>
+        :root {
+            --bs-body-color: #1B2A1B;
+            --bs-emphasis-color: #1B2A1B;
+            --bs-secondary-color: #46583F;
+            --bs-border-color: rgba(27, 42, 27, 0.16);
+            --bs-link-color: #2E5E3A;
+            --bs-link-hover-color: #1B2A1B;
+
+            --page-bg: #FFFFFF;
+            --ink: #1B2A1B;
+            --muted: #46583F;
+            --accent: #2E5E3A;
+        }
+
+        html {
+            scrollbar-color: rgba(27, 42, 27, 0.35) var(--page-bg);
+        }
+
+        body {
+            background-color: var(--page-bg);
+            color: var(--ink);
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        ::selection {
+            background: var(--ink);
+            color: var(--page-bg);
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+
+        h1, h2, h3 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: 700;
+            line-height: 1.15;
+            text-wrap: balance;
+        }
+
+        .navbar {
+            --bs-navbar-color: var(--ink);
+            --bs-navbar-hover-color: var(--accent);
+            --bs-navbar-active-color: var(--accent);
+            background: transparent;
+        }
+
+        .navbar .navbar-brand {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: 700;
+        }
+
+        .navbar-toggler {
+            border-color: rgba(27, 42, 27, 0.35);
+        }
+
+        main.container {
+            max-width: 44rem;
+        }
+
+        .footer {
+            color: var(--muted);
+        }
+
+        .footer a {
+            color: var(--muted);
+        }
+    </style>
+    @await RenderSectionAsync("Styles", required: false)
 </head>
 <body>
     <header>
-        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+        <nav class="navbar navbar-expand-sm border-bottom mb-3">
             <div class="container-fluid">
                 <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">WebApplication1</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
@@ -21,10 +93,13 @@
                 <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
                     <ul class="navbar-nav flex-grow-1">
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                            <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                            <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Yancy">Yancy Allen</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="TeemerProfile">Teemer's Profile</a>
@@ -40,7 +115,7 @@
         </main>
     </div>
 
-    <footer class="border-top footer text-muted">
+    <footer class="border-top footer">
         <div class="container">
             &copy; 2026 - WebApplication1 - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
         </div>

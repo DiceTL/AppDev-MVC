@@ -26,6 +26,8 @@ public class HomeController : Controller
         data.Age = 00;
         data.Program = "Computer Science";
         data.School = "Polytechnic University of the Philippines";
+        data.LinkedIn = "https://www.linkedin.com/in/jimuellepatron";
+        data.GitHub = "https://github.com/Jimuelle07";
 
 
         return View(data);

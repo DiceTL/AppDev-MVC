@@ -10,4 +10,8 @@ public class JimInfo
     public string Program { get; set; }
 
     public string School { get; set; }
+
+    public string LinkedIn { get; set; }
+
+    public string GitHub { get; set; }
 }

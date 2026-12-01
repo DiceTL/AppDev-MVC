@@ -1,0 +1,113 @@
+.main {
+  display: flex;
+  height: 650px;
+  width: 1300px;
+  gap: 20px;
+}
+
+.leftContainer {
+  background-color: #f4f9fd;
+  height: 100%;
+  width: 30%;
+  padding: 20px;
+  border-radius: 20px;
+  border: 2px solid #e3eefc;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile img {
+  border-radius: 50%;
+  height: 100px;
+  width: 100px;
+}
+
+.profile h1{
+  font-size: 24px;
+}
+
+.about {
+  font-size: 16px;
+}
+
+.links {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+}
+
+.links li {
+  background-color: white;
+  padding: 10px 20px;
+  margin: 0;
+  border-radius: 12px;
+  border: 2px solid #e3eefc;
+}
+
+.rightContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+  width: 70%;
+  padding: 20px;
+}
+
+.intro {
+  padding: 10px;
+}
+
+.intro h1 {
+  color: #0538e3;
+  font-size: 32px;
+}
+
+.intro p {
+  margin-bottom: 0;
+}
+
+.interests, .learning {
+  display: flex;
+  flex-direction: column;
+  background-color: #f4f9fd;
+  padding: 10px;
+  border-radius: 12px;
+  color: #0538e3;
+  border: 2px solid #e3eefc;
+}
+
+.interests ul, .learning ul {
+  background-color: aliceblue;
+  color: black;
+  display: flex;
+  gap: 20px;
+  flex-direction: row;
+  list-style-type: none;
+  justify-content: start;
+  align-items: center;
+}
+
+.interests li, .learning li{
+  font-size: 12px;
+  background-color: white;
+  padding: 6px 12px;
+  border-radius: 14px;
+  border: 2px solid #e3eefc;
+}
+/* .learning {
+  background-color: azure;
+  padding: 30px;
+}
+
+.learning ul {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+} */

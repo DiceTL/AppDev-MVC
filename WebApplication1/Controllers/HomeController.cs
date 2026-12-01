@@ -21,9 +21,11 @@ public class HomeController : Controller
         YancyInfo data = new YancyInfo();
 
         data.Name = "Yancy";
-        data.Age = 17;
-        data.Program = "BSIT";
-        data.School = "DLSU";
+        data.Age = 19;
+        data.Program = "BSCS";
+        data.School = "Polytechnic University of the Philippines";
+        data.Description = "I'm a Bachelor of Science in Computer Science student at the Polytechnic University of the Philippines (PUP), passionate about technology, software development, and continuous learning. My long-term goal is to become a Data Engineer, where I can work with data to build efficient systems and develop solutions that support better decision-making.";
+        data.Description += " Currently, I'm expanding my interests into mobile app development, exploring how to create applications that are functional, user-friendly, and practical. I enjoy experimenting with different technologies, learning new tools, and working on personal projects that help me strengthen my programming and problem-solving skills.";
         return View(data);
     }
 

@@ -10,4 +10,6 @@ public class YancyInfo
     public string Program {get; set; }
 
     public string School { get; set; }
+
+    public string Description { get; set; }
 }

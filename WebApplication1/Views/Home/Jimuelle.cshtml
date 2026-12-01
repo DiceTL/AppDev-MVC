@@ -1,0 +1,45 @@
+@model WebApplication1.Models.JimInfo
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@Model.FullName</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/jimuelle.css" asp-append-version="true" />
+</head>
+<body>
+    <main class="stage">
+        <section class="hero">
+            <figure class="photo">
+                <img src="~/img/jimuelle.jpg" alt="@Model.FullName on stage holding a mic" />
+            </figure>
+
+            <div class="info">
+                <p class="tag">PLAYER 1</p>
+                <h1>@Model.FullName</h1>
+                <p class="line">@Model.Program</p>
+                <p class="line">@Model.School</p>
+                <p class="bio">
+                    hey, i'm jim. cs student, mostly building web stuff and poking at blockchain.
+                    that's me pitching on stage, trying not to drop the mic.
+                </p>
+
+                <div class="blocks">
+                    <a class="qblock" href="@Model.LinkedIn" target="_blank" rel="noopener"><span>?</span><em>LinkedIn</em></a>
+                    <a class="qblock" href="@Model.GitHub" target="_blank" rel="noopener"><span>?</span><em>GitHub</em></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="foot">&copy; @DateTime.Now.Year @Model.FullName</footer>
+
+    <script src="~/js/jimuelle.js" asp-append-version="true"></script>
+</body>
+</html>

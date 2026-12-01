@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\jomalyne\\AppDev-MVC\\WebApplication1\\WebApplication1.csproj": {}
+    "/home/tyrone-teemer/Desktop/github_projects/AppDev-MVC/WebApplication1/WebApplication1.csproj": {}
   },
   "projects": {
-    "C:\\Users\\jomalyne\\AppDev-MVC\\WebApplication1\\WebApplication1.csproj": {
+    "/home/tyrone-teemer/Desktop/github_projects/AppDev-MVC/WebApplication1/WebApplication1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\jomalyne\\AppDev-MVC\\WebApplication1\\WebApplication1.csproj",
+        "projectUniqueName": "/home/tyrone-teemer/Desktop/github_projects/AppDev-MVC/WebApplication1/WebApplication1.csproj",
         "projectName": "WebApplication1",
-        "projectPath": "C:\\Users\\jomalyne\\AppDev-MVC\\WebApplication1\\WebApplication1.csproj",
-        "packagesPath": "C:\\Users\\jomalyne\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\jomalyne\\AppDev-MVC\\WebApplication1\\obj\\",
+        "projectPath": "/home/tyrone-teemer/Desktop/github_projects/AppDev-MVC/WebApplication1/WebApplication1.csproj",
+        "packagesPath": "/home/tyrone-teemer/.nuget/packages/",
+        "outputPath": "/home/tyrone-teemer/Desktop/github_projects/AppDev-MVC/WebApplication1/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\jomalyne\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/home/tyrone-teemer/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -24,7 +24,6 @@
         },
         "frameworks": {
           "net10.0": {
-            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {}
           }
@@ -39,11 +38,10 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net10.0": {
-          "framework": "net10.0",
           "targetAlias": "net10.0",
           "imports": [
             "net461",
@@ -64,7 +62,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.112/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
